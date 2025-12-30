@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Advanced Chat UI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="chat-app">
+
+  <div class="chat-header">
+    <div class="user">
+      <div class="avatar">
+        <span class="online"></span>
+      </div>
+      <div>
+        <h4>Alex</h4>
+        <small>online</small>
+      </div>
+    </div>
+  </div>
+
+  <div class="chat-body" id="chatBody">
+    <div class="msg left">
+      <p>Hello! 👋</p>
+    </div>
+
+    <div class="msg right">
+      <p>Hey! How’s it going?</p>
+    </div>
+
+    <div class="typing">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+
+  <div class="chat-footer">
+    <input type="text" id="messageInput" placeholder="Type a message..." />
+    <button onclick="sendMessage()">➤</button>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
